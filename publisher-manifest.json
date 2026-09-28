@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "7fc807b07e309174a02fb15a",
+  "owner": "juqvks",
+  "repo": "page-31372ba1f97b77c3c609f6f9",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "31372ba1f97b77c3c609f6f9",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "4d146a37701d7b771f23b4eca748f6e62a5bf0a40cc9b16b9b84b517f57cd661",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云提供专业VPN加速服务，稳定高速线路，支持流媒体解锁和多设备在线。访问官网下载客户端，开启您的全球网络之旅。",
+          "AI_DESCRIPTION": "大哥云提供专业VPN加速服务，稳定高速线路，支持流媒体解锁和多设备在线。访问官网下载客户端，开启您的全球网络之旅。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --green: #228B22;\n            --beige: #F5F5DC;\n        }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            line-height: 1.7;\n            color: #333;\n            background-color: var(--beige);\n            margin: 0;\n            padding: 0;\n            max-width: 100%;\n            overflow-x: hidden;\n        }\n        header {\n            background-color: #fff;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.08);\n            position: sticky;\n            top: 0;\n            z-index: 100;\n        }\n        nav {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 1rem 1.5rem;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            flex-wrap: wrap;\n        }\n        nav a {\n            color: var(--green);\n            text-decoration: none;\n            font-weight: 500;\n            margin: 0 0.75rem;\n            font-size: 0.95rem;\n        }\n        nav a:hover {\n            text-decoration: underline;\n        }\n        .logo {\n            font-size: 1.5rem;\n            font-weight: bold;\n            color: var(--green);\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 2rem 1.5rem;\n        }\n        .hero {\n            background: linear-gradient(to bottom, var(--green), #8FBC8F);\n            color: white;\n            padding: 4rem 1.5rem;\n            text-align: center;\n            margin-bottom: 3rem;\n            border-radius: 12px;\n        }\n        .hero h1 {\n            font-size: 3.2rem;\n            margin: 0 0 0.5rem;\n            font-weight: 700;\n        }\n        .hero p {\n            font-size: 1.35rem;\n            margin: 0.5rem 0 1.5rem;\n            opacity: 0.95;\n        }\n        .section {\n            margin-bottom: 3rem;\n        }\n        .section h2 {\n            color: var(--green);\n            font-size: 1.75rem;\n            border-bottom: 3px solid var(--green);\n            padding-bottom: 0.75rem;\n            margin-bottom: 1.25rem;\n        }\n        p {\n            font-size: 1.05rem;\n            margin-bottom: 1.25rem;\n        }\n        ul, ol {\n            padding-left: 1.5rem;\n        }\n        li {\n            margin-bottom: 0.75rem;\n            font-size: 1.05rem;\n        }\n        .features {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n            gap: 1.25rem;\n        }\n        .feature {\n            background: white;\n            padding: 1.25rem;\n            border-radius: 8px;\n            box-shadow: 0 4px 12px rgba(0,0,0,0.06);\n            transition: transform 0.2s;\n        }\n        .feature:hover {\n            transform: translateY(-4px);\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));\n            gap: 1.5rem;\n        }\n        .plan {\n            background: white;\n            padding: 1.75rem;\n            border-radius: 10px;\n            box-shadow: 0 6px 16px rgba(0,0,0,0.1);\n            border: 4px solid var(--green);\n            position: relative;\n        }\n        .plan.featured {\n            border-color: var(--green);\n            transform: scale(1.03);\n        }\n        .plan h3 {\n            margin-top: 0;\n            color: var(--green);\n            font-size: 1.4rem;\n        }\n        .faq {\n            max-width: 820px;\n            margin: 0 auto;\n        }\n        details {\n            margin-bottom: 1.25rem;\n            background: white;\n            border-radius: 10px;\n            overflow: hidden;\n            box-shadow: 0 4px 12px rgba(0,0,0,0.05);\n        }\n        summary {\n            padding: 1.25rem 1.5rem;\n            font-weight: 600;\n            font-size: 1.1rem;\n            cursor: pointer;\n            background: var(--beige);\n            color: var(--green);\n            list-style: none;\n        }\n        summary:hover {\n            background: #e8f5e9;\n        }\n        footer {\n            background: var(--green);\n            color: white;\n            text-align: center;\n            padding: 2.5rem 1.5rem;\n            font-size: 0.95rem;\n        }\n        @media (max-width: 768px) {\n            .hero h1 {\n                font-size: 2.4rem;\n            }\n            nav {\n                flex-direction: column;\n                gap: 1rem;\n            }\n            nav a {\n                margin: 0 0.5rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <nav>\n            <div class=\"logo\">大哥云</div>\n            <div>\n                <a href=\"#intro\">品牌简介</a>\n                <a href=\"#scenarios\">使用场景</a>\n                <a href=\"#guide\">操作指南</a>\n                <a href=\"#plans\">套餐</a>\n                <a href=\"#faq\">常见问题</a>\n            </div>\n        </nav>\n    </header>\n    <main>\n        <section class=\"hero\">\n            <h1>大哥云</h1>\n            <p>稳定高速的VPN加速器</p>\n            <p>专业线路优化，解锁全球内容</p>\n        </section>\n\n        <section id=\"intro\" class=\"section\">\n            <h2>品牌简介</h2>\n            <p>大哥云是一款专注于网络加速与安全连接的优质服务品牌。通过先进技术，我们为用户提供稳定、安全的高速网络环境，帮助您轻松突破地域限制，畅享全球优质内容。</p>\n        </section>\n\n        <section id=\"scenarios\" class=\"section\">\n            <h2>使用场景</h2>\n            <p>大哥云适用于多种日常与工作网络需求：</p>\n            <ul>\n                <li>解锁国际流媒体平台（如Netflix、YouTube、Disney+）</li>\n                <li>全球节点高速访问与内容同步</li>\n                <li>日常上网加速与隐私保护</li>\n                <li>远程办公与多设备同步使用</li>\n            </ul>\n        </section>\n\n        <section id=\"guide\" class=\"section\">\n            <h2>操作指南</h2>\n            <ol>\n                <li>访问官网下载最新客户端</li>\n                <li>注册账号并完成验证</li>\n                <li>选择适合您的套餐</li>\n                <li>连接到理想节点</li>\n                <li>立即享受高速稳定连接</li>\n            </ol>\n        </section>\n\n        <section id=\"plans\" class=\"section\">\n            <h2>选择适合您的套餐</h2>\n            {{PLANS_HTML}}\n        </section>\n\n        <section id=\"faq\" class=\"section\">\n            <h2>常见问题</h2>\n            <div class=\"faq\">\n                <details>\n                    <summary>大哥云是什么？</summary>\n                    <p>大哥云是一款专业的VPN加速器，提供安全稳定的网络连接服务，帮助用户突破地域限制，畅享高速网络。</p>\n                </details>\n                <details>\n                    <summary>大哥云支持哪些设备？</summary>\n                    <p>支持多种主流设备，包括电脑、手机、平板和智能电视等。</p>\n                </details>\n                <details>\n                    <summary>如何选择合适的套餐？</summary>\n                    <p>根据您的流量需求和使用规模选择基础版、旗舰版或团队版。</p>\n                </details>\n                <details>\n                    <summary>大哥云可以解锁哪些流媒体？</summary>\n                    <p>支持主流流媒体平台的原生解锁，提供稳定高速的观看体验。</p>\n                </details>\n                <details>\n                    <summary>如何下载客户端？</summary>\n                    <p>在官网下载页面获取适用于您设备的客户端，操作简单易懂。</p>\n                </details>\n                <details>\n                    <summary>售后支持如何？</summary>\n                    <p>提供7x24在线支持，优先工单响应，保障您的使用无忧。</p>\n                </details>\n            </div>\n        </section>\n\n        <section id=\"clients\" class=\"section\">\n            <h2>合作伙伴</h2>\n            {{CLIENTS_HTML}}\n        </section>\n    </main>\n    <footer>\n        <p>© 2024 大哥云 所有权利保留 | <a href=\"#\">隐私政策</a> | <a href=\"#\">使用条款</a></p>\n    </footer>\n\n",
+          "hash": "ec40f505c7e7a1a654f36cdf1ffaae9a4bbb889ac8fc81ea9d80a70f735d2ec5",
+          "seo": {
+            "title": "大哥云 - 稳定VPN加速器 | 官网下载",
+            "keywords": "大哥云, VPN加速器, 大哥云VPN, 客户端下载, 网络加速, 机场订阅",
+            "description": "大哥云提供专业VPN加速服务，稳定高速线路，支持流媒体解锁和多设备在线。访问官网下载客户端，开启您的全球网络之旅。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "quanshanrc.cn",
+    "host": "m.quanshanrc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "quanshanrc.cn",
+      "url": "https://quanshanrc.cn/",
+      "label": "YukiMo",
+      "apex": "quanshanrc.cn",
+      "kind": null,
+      "identity": "ju79qjwha/page-20bffdf002182cdd96a4585e"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "ac99f5ff1f2bf13532c0dc32edee0507654e753c8a97d7edb2b3aa359c132758",
+    "sitemap.xml": "863c7c553466d65f45215e91678e20877e20ffae4cac3dd18ae1da6f7053d424",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b562a83ebedf75e9a07e294012513ad7fa19ed8aeb40a8d73552504c4f9bbac9",
+    "robots.txt": "cb225abadeed5ac7039e8d474b328d0973e2f62523084d0c078a4993ee625061",
+    "813e7c033b92eecf0acd90a9c640a5a9.txt": "453ba620aae76cb775e52117f3b953a166b4b14bf5ca798564a2431018beab8f"
+  },
+  "revision": "c5bb7e4b9e2883886cc47aac71a042dbd7d668199f81f23429e6b47024be5e1a"
+}
